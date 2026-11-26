@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated runtime output and audit logs
+encrypted_output/
+logs/
+
+# Environment / IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Instruction file
+*Role & Objective*
